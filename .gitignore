@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.cc-think/
+.tmp-schema.json
+*.egg-info/
+.DS_Store
+dist/
+build/
+*.egg

@@ -1,0 +1,3 @@
+default_agent = "claude"
+plan_dir = ".cc-think/plans"
+strict_keywords = ["auth", "payment", "migration", "security", "database", "production", "refactor"]
